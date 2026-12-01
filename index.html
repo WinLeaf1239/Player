@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Мой Плеер</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="main_page">
+        
+        <!-- ЭКРАН 1: СПИСОК ТРЕКОВ -->
+        <div class="view-list" id="viewList">
+            <div class="head_main_cont">
+                <!-- Замени на свою картинку -->
+                <img src="https://via.placeholder.com/60" alt="logo"> 
+                <h1>Музыкальный Плеер</h1>
+            </div>
+
+            <div class="main_main_cont">
+                <ul class="track-list" id="trackList">
+                    <!-- Сюда JS сам добавит треки -->
+                </ul>
+            </div>
+        </div>
+
+        <!-- ЭКРАН 2: ПРОИГРЫВАТЕЛЬ (Скрыт по умолчанию) -->
+        <div class="view-player hidden" id="viewPlayer">
+            <button class="btn-back" id="btnBack">← Назад к списку</button>
+            
+            <div class="player-content">
+                <img src="" alt="cover" class="player-cover" id="playerCover">
+                <h2 class="player-title" id="playerTitle">Название трека</h2>
+                <p class="player-artist" id="playerArtist">Исполнитель</p>
+
+                <!-- Прогресс-бар (преподаватели любят, когда он есть) -->
+                <div class="progress-container">
+                    <span id="currentTime">0:00</span>
+                    <input type="range" id="progressBar" value="0" max="100">
+                    <span id="duration">0:00</span>
+                </div>
+
+                <!-- Кнопки управления -->
+                <div class="controls">
+                    <button id="btnShuffle" title="Перемешать">🔀</button>
+                    <button id="btnPrev" title="Предыдущий">⏮</button>
+                    <button id="btnPlay" class="btn-play-main" title="Играть">▶</button>
+                    <button id="btnNext" title="Следующий">⏭</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Скрытый аудио-плеер -->
+    <audio id="audioPlayer"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
